@@ -10,13 +10,14 @@ print("5. Modulus")
 print("6. Exponentiation")
 print("7. Floor Division")
 print("8. Average")
-print("9. Exit")
+print("9. Square Root")
+print("10. Exit")
 
-operation = int(input("Enter the operation you want to perform (1-9): "))
+operation = int(input("Enter the operation you want to perform (1-10): "))
 
 print("You have selected operation number:", operation)
 
-if operation == 9:
+if operation == 10:
     print("Exiting the program. Goodbye!")
     exit()
 
@@ -97,6 +98,11 @@ elif operation == 8:
 
  result = average(a, b)
  print("The average is:", result)
+
+elif operation == 9:
+
+   def power_of_b(a,b):
+      return (a**b)
 
 else:
  print("Invalid operation selected. Please choose a number between 1 and 9.")
