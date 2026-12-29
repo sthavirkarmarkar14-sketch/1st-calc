@@ -98,4 +98,6 @@ elif operation == 8:
  result = average(a, b)
  print("The average is:", result)
 
+else:
+ print("Invalid operation selected. Please choose a number between 1 and 9.")
 
