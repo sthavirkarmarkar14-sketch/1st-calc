@@ -1,4 +1,5 @@
 print("Welcome to the simple calculator program!")
+print ("made by STHAVIR")
 
 print("You can perform the following operations:")
 print("1. Addition")
