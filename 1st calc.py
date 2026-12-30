@@ -10,7 +10,7 @@ print("5. Modulus")
 print("6. Exponentiation")
 print("7. Floor Division")
 print("8. Average")
-print("9. Square Root")
+print("9. Power of b")
 print("10. Exit")
 
 operation = int(input("Enter the operation you want to perform (1-10): "))
