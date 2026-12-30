@@ -18,7 +18,30 @@
           <span class="brand__icon" aria-hidden="true">＋</span>
           <span>1st<span class="brand__accent">Calc</span></span>
         </a>
-        <span class="header-note">Simple math, made easy</span>
+        <div class="header-actions">
+          <span class="header-note">Simple math, made easy</span>
+          <label class="brightness-control" title="Brightness">
+            <span class="brightness-control__icon" aria-hidden="true">☀</span>
+            <input
+              id="brightness-control"
+              type="range"
+              min="50"
+              max="150"
+              step="5"
+              value="100"
+              aria-label="Brightness"
+            />
+          </label>
+          <button
+            id="theme-toggle"
+            class="theme-toggle"
+            type="button"
+            aria-label="Switch to dark mode"
+            title="Switch to dark mode"
+          >
+            <span class="theme-toggle__icon" aria-hidden="true">☾</span>
+          </button>
+        </div>
       </header>
 
       <section class="calculator__body" aria-labelledby="page-title">

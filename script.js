@@ -5,6 +5,45 @@ const operationInput = document.querySelector("#operation");
 const operatorDisplay = document.querySelector("#operator-display");
 const resultOutput = document.querySelector("#result");
 const resultValue = resultOutput.querySelector(".result__value");
+const themeToggle = document.querySelector("#theme-toggle");
+const themeToggleIcon = themeToggle.querySelector(".theme-toggle__icon");
+const brightnessControl = document.querySelector("#brightness-control");
+
+const savedBrightness = localStorage.getItem("1st-calc-brightness");
+setBrightness(savedBrightness ?? "100");
+
+brightnessControl.addEventListener("input", () => {
+  setBrightness(brightnessControl.value);
+  localStorage.setItem("1st-calc-brightness", brightnessControl.value);
+});
+
+function setBrightness(brightness) {
+  const validBrightness = Math.min(150, Math.max(50, Number(brightness) || 100));
+  brightnessControl.value = validBrightness;
+  document.documentElement.style.setProperty("--brightness", `${validBrightness}%`);
+  brightnessControl.setAttribute("aria-valuetext", `${validBrightness}% brightness`);
+}
+
+const savedTheme = localStorage.getItem("1st-calc-theme");
+const preferredTheme = window.matchMedia("(prefers-color-scheme: dark)").matches
+  ? "dark"
+  : "light";
+
+setTheme(savedTheme === "dark" || savedTheme === "light" ? savedTheme : preferredTheme);
+
+themeToggle.addEventListener("click", () => {
+  const nextTheme = document.documentElement.dataset.theme === "dark" ? "light" : "dark";
+  setTheme(nextTheme);
+  localStorage.setItem("1st-calc-theme", nextTheme);
+});
+
+function setTheme(theme) {
+  document.documentElement.dataset.theme = theme;
+  const isDark = theme === "dark";
+  themeToggleIcon.textContent = isDark ? "☀" : "☾";
+  themeToggle.setAttribute("aria-label", isDark ? "Switch to light mode" : "Switch to dark mode");
+  themeToggle.title = isDark ? "Switch to light mode" : "Switch to dark mode";
+}
 
 const operatorSymbols = {
   add: "+",
