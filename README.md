@@ -8,8 +8,6 @@ help me understand how GitHub works , what is push , commit , etc<B>
 
 THANK YOU FOR VISITING
 
-A beginner-friendly calculator project with a Python command-line version and a browser-based frontend.
-
 ## Run the frontend
 
 Open `index.html` in a web browser. No installation or build step is required.
