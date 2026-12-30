@@ -10,7 +10,7 @@ THANK YOU FOR VISITING
 
 ## Live Demo
 
-Try the calculator in your browser: [Open 1st Calc](https://github.io) https://sthavirkarmarkar14-sketch.github.io/1st-calc/
+Try the calculator in your browser: https://sthavirkarmarkar14-sketch.github.io/1st-calc/
 
 ## Run the frontend
 
