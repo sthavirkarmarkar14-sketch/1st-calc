@@ -1,0 +1,90 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta
+      name="description"
+      content="A simple calculator for everyday arithmetic."
+    />
+    <title>1st Calc — Simple Calculator</title>
+    <link rel="stylesheet" href="style.css" />
+    <script src="script.js" defer></script>
+  </head>
+  <body>
+    <main class="calculator">
+      <header class="calculator__header">
+        <a class="brand" href="#" aria-label="1st Calc home">
+          <span class="brand__icon" aria-hidden="true">＋</span>
+          <span>1st<span class="brand__accent">Calc</span></span>
+        </a>
+        <span class="header-note">Simple math, made easy</span>
+      </header>
+
+      <section class="calculator__body" aria-labelledby="page-title">
+        <p class="eyebrow">YOUR EVERYDAY CALCULATOR</p>
+        <h1 id="page-title">What would you like to calculate?</h1>
+        <p class="intro">Enter two numbers and choose an operation to get started.</p>
+
+        <form id="calculator-form">
+          <div class="fields">
+            <label class="field">
+              <span>First number</span>
+              <input
+                id="first-number"
+                name="first-number"
+                type="number"
+                step="any"
+                placeholder="e.g. 24"
+                required
+              />
+            </label>
+
+            <div id="operator-display" class="operator" aria-hidden="true">+</div>
+
+            <label class="field">
+              <span>Second number</span>
+              <input
+                id="second-number"
+                name="second-number"
+                type="number"
+                step="any"
+                placeholder="e.g. 6"
+                required
+              />
+            </label>
+          </div>
+
+          <label class="field operation-field">
+            <span>Operation</span>
+            <select id="operation" name="operation">
+              <option value="add">Addition (+)</option>
+              <option value="subtract">Subtraction (−)</option>
+              <option value="multiply">Multiplication (×)</option>
+              <option value="divide">Division (÷)</option>
+              <option value="modulus">Modulus (%)</option>
+              <option value="exponent">Exponentiation (a to the power of b)</option>
+              <option value="floor">Floor division (//)</option>
+              <option value="average">Average</option>
+              <option value="power-b">Power of the second number (a to the power of b)</option>
+            </select>
+          </label>
+
+          <button class="calculate-button" type="submit">
+            Calculate <span aria-hidden="true">→</span>
+          </button>
+        </form>
+
+        <output id="result" class="result" aria-live="polite">
+          <span class="result__label">YOUR RESULT</span>
+          <span class="result__value">—</span>
+        </output>
+      </section>
+
+      <footer class="calculator__footer">
+        <span>Made for curious minds.</span>
+        <span>1st Calc</span>
+      </footer>
+    </main>
+  </body>
+</html>
